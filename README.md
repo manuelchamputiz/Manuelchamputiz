@@ -71,7 +71,7 @@ Validación de compatibilidad y diseño responsive de una funcionalidad web en m
 
 ## 📫 Contacto
 - 📍 Colombia  
-- 💼 LinkedIn: www.linkedin.com/in/manuel-champutiz-885a87351
+- 💼 LinkedIn: https://www.linkedin.com/in/manuel-champutiz-885a87351?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BDw0Iwv%2BuTz6%2BGJTTVgNJGg%3D%3D
 - 💻 GitHub: https://github.com/manuelchamputiz
 
 ---
