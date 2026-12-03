@@ -78,6 +78,9 @@ Pruebas automatizadas del flujo completo de solicitud de un taxi con Python, Sel
 🔹 Esperas explícitas (WebDriverWait)
 🔹 Localizadores ID, XPath y CSS Selector
 
+📎 Repositorio:
+👉 https://github.com/manuelchamputiz/qa-project-Urban-Routes-es
+
 ---
 
 ### 🌐 Testing Cross-Browser y Responsive
