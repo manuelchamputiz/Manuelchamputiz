@@ -1,14 +1,14 @@
 # 👋 Hola, soy Manuel Champutiz
 
-🎯 **QA Tester Jr / QA Engineer en formación**  
-Apasionado por el aseguramiento de la calidad del software, con enfoque en testing manual, análisis de requisitos y documentación de pruebas. Actualmente me formo como **QA Engineer en el Bootcamp de TripleTen**, aplicando buenas prácticas de QA en proyectos simulados de entornos reales.
+🎯 **QA Tester Junior · Certificado TripleTen 2026**
+Apasionado por el aseguramiento de la calidad del software, con enfoque en testing manual, testing de API, automatización con Python y Selenium, y documentación de pruebas. Completé el **bootcamp de QA Engineering de TripleTen**, donde apliqué buenas prácticas de QA en proyectos de entornos reales.
 
 ---
 
 ## 🧠 Sobre mí
 Cuento con experiencia en análisis de información, validación de procesos y control de calidad, adquirida tanto en mi formación académica como en mi experiencia laboral. Me caracterizo por la atención al detalle, el pensamiento analítico y la orientación a la mejora continua del producto y la experiencia del usuario.
 
-🎯 **Objetivo profesional:**  
+🎯 **Objetivo profesional:**
 Iniciar mi carrera en tecnología como **QA Tester / QA Engineer Jr**, aportando valor a los equipos de desarrollo mediante pruebas funcionales, detección temprana de errores y documentación clara y estructurada.
 
 ---
@@ -19,6 +19,7 @@ Iniciar mi carrera en tecnología como **QA Tester / QA Engineer Jr**, aportando
 - Testing manual
 - Testing funcional
 - Testing exploratorio
+- Testing de API
 - Testing cross-browser
 - Testing responsive
 - Control de calidad (QA)
@@ -31,10 +32,13 @@ Iniciar mi carrera en tecnología como **QA Tester / QA Engineer Jr**, aportando
 - Análisis de valores límite
 
 ### 🔹 Herramientas
+- Python
+- Selenium WebDriver
+- Pytest
 - Jira (reporte y seguimiento de bugs)
 - Postman (pruebas de API)
 - Chrome DevTools
-- GitHub
+- Git / GitHub
 - SQL básico
 - Excel / Google Sheets
 
@@ -45,35 +49,50 @@ Iniciar mi carrera en tecnología como **QA Tester / QA Engineer Jr**, aportando
 
 ## 📂 Proyectos destacados
 
-### 🧪 Testing Manual – Urban Routes
-Análisis de requisitos y ejecución de pruebas manuales para una aplicación web de transporte.
+### 🧪 Testing Funcional y Exploratorio – SauceDemo (e-commerce)
+10 casos de prueba sobre login, catálogo, carrito y checkout, ejecutados con 4 perfiles de usuario.
 
-🔹 Diseño de casos de prueba  
-🔹 Reporte de bugs en Jira  
-🔹 Creación de checklists QA  
+🔹 **Resultado:** 7/10 casos pasaron · 3 bugs documentados (1 crítico que bloquea el checkout)
+🔹 Severidad, pasos de reproducción, resultado esperado vs. real
 
-📎 Repositorio:  
-👉 https://github.com/manuelchamputiz/urban-routes-testing
+📎 Repositorio:
+👉 https://github.com/manuelchamputiz/portafolio-qa/tree/main/saucedemo-testing
+
+---
+
+### 🔌 Testing de API – ReqRes (CRUD de usuarios)
+8 casos de prueba sobre GET, POST, PUT y DELETE, más casos límite.
+
+🔹 **Resultado:** 7/8 casos pasaron · hallazgo de falta de validación de campos requeridos
+🔹 Verificación de códigos de estado HTTP y estructura de respuesta
+
+📎 Repositorio:
+👉 https://github.com/manuelchamputiz/portafolio-qa/tree/main/api-testing-reqres
+
+---
+
+### 🤖 Automatización UI – Urban Routes
+Pruebas automatizadas del flujo completo de solicitud de un taxi con Python, Selenium WebDriver y Pytest.
+
+🔹 Patrón Page Object Model (POM)
+🔹 Esperas explícitas (WebDriverWait)
+🔹 Localizadores ID, XPath y CSS Selector
 
 ---
 
 ### 🌐 Testing Cross-Browser y Responsive
 Validación de compatibilidad y diseño responsive de una funcionalidad web en múltiples navegadores.
 
-🔹 Pruebas en Chrome y Firefox  
-🔹 Checklist de compatibilidad  
-🔹 Reporte de resultados  
+🔹 Pruebas en Chrome y Firefox
+🔹 Checklist de compatibilidad
+🔹 Reporte de resultados
 
-📎 Repositorio:  
-👉 https://github.com/manuelchamputiz/cross-browser-responsive-testing
+📎 Repositorio:
+👉 https://github.com/manuelchamputiz/portfolio-qa-manuel
 
 ---
 
 ## 📫 Contacto
-- 📍 Colombia  
-- 💼 LinkedIn: https://www.linkedin.com/in/manuel-champutiz-885a87351?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BDw0Iwv%2BuTz6%2BGJTTVgNJGg%3D%3D
+- 📍 Colombia
+- 💼 LinkedIn: https://www.linkedin.com/in/manuel-champutiz-885a87351
 - 💻 GitHub: https://github.com/manuelchamputiz
-
----
-
-⭐ *Este perfil se encuentra en constante actualización a medida que avanzo en mi formación como QA Engineer.*
