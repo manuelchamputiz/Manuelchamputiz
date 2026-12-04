@@ -83,6 +83,18 @@ Pruebas automatizadas del flujo completo de solicitud de un taxi con Python, Sel
 
 ---
 
+### 🔗 Automatización de API – Urban Grocers
+9 pruebas automatizadas del campo `name` al crear kits de productos (`POST /api/v1/kits`) con Python, Pytest y Requests.
+
+🔹 Análisis de valores límite (1, 511 y 512 caracteres)
+🔹 Casos positivos y negativos (vacío, sin campo, tipo de dato incorrecto)
+🔹 Validación de códigos 201 y 400
+
+📎 Repositorio:
+👉 https://github.com/manuelchamputiz/qa-project-Urban-Grocers-app-es
+
+---
+
 ### 🌐 Testing Cross-Browser y Responsive
 Validación de compatibilidad y diseño responsive de una funcionalidad web en múltiples navegadores.
 
